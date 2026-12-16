@@ -34,16 +34,15 @@ The fields are prefilled from the IGC header; change anything that is not right.
 | ICAO type designator | `GLID` | the generic glider designator; enter a specific one such as `AS21` if you know it |
 | Callsign | competition id, else glider id | what other pilots see |
 | Model title | glider type | the exact aircraft title installed in the replaying simulator makes JoinFS replay that model |
-| Livery | (empty) | MSFS 2024 builds only; leave empty if unsure |
+| Livery | (empty) | exact MSFS 2024 livery name; leave empty if unsure |
 | Pilot name | pilot | |
-| JoinFS build | | asked **only when the converter runs on its own**; embedded in an application the host usually decides this |
 
 The aircraft category is set to *glider* without asking. The form also shows the converter's usual helpers: an
 elevation check at the place the flight touches the ground, and hints when the track looks odd.
 
 ## 5. Convert and download
 
-Press **Convert**. The recording is offered for download as `<name>.jfs`; put it in JoinFS's recordings folder and replay
+Press **Convert**. The recording is offered for download as `<name>.jfs2`; put it in JoinFS's recordings folder and replay
 it from JoinFS.
 
 ## Tips

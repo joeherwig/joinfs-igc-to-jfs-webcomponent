@@ -26,6 +26,7 @@ class Quiet extends (DOMParser || Object) { constructor() { super({ onError() {}
 test('an IGC flight converts to a JoinFS recording through the GPX converter', { skip: !available && 'joinfs-gpx-to-jfs not found' }, () => {
   const { points, meta } = parse(makeIgc(syntheticFlight({ seconds: 600 }), { compId: 'XY' }));
   const { data, info } = Gpx2Jfs.convert(toGpx(points, 'test'), { icaoType: 'GLID', callsign: 'XY', model: meta.gliderType, typerole: 5 }, Quiet);
+  assert.deepEqual([...data.subarray(0, 8)], [0xfa, 0, 0x4a, 0x46, 0x53, 0x32, 0x0d, 0x0a], 'a .jfs2 file');
   assert.ok(data.length > 1000);
   assert.equal(info.inputPoints, 600);
   assert.ok(Math.abs(info.durationS - 599) < 1.5, `duration ${info.durationS}`);

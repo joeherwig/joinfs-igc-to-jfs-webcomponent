@@ -1,6 +1,6 @@
 # joinfs-igc-to-jfs
 
-A web component that turns **IGC glider flight logs** into **JoinFS recordings** (`.jfs`) in the browser, so a real
+A web component that turns **IGC glider flight logs** into **JoinFS recordings** (`.jfs2`, JoinFS 26.8 and later) in the browser, so a real
 soaring flight can be replayed in JoinFS. Nothing is uploaded.
 
 It is a thin wrapper around [joinfs-gpx-to-jfs](https://github.com/joeherwig/joinfs-gpx-to-jfs-webcomponent): the
@@ -29,7 +29,7 @@ More in the [wiki sources](docs/wiki/Home.md): how to use it, embedding, IGC det
 ```
 
 The user drops an IGC file (or chooses one); a summary of the flight appears with the converter's form below it. Press
-Convert and the `.jfs` is offered for download and announced in the `converted` event.
+Convert and the `.jfs2` is offered for download and announced in the `converted` event.
 
 ### Prefill from the IGC header
 
@@ -48,7 +48,6 @@ Convert and the `.jfs` is offered for download and announced in the `converted` 
 | `lang` | force a language (observed; see Languages) |
 | `converter-src` | URL of `joinfs-gpx-to-jfs.js` if the element is not defined yet (default: next to this script) |
 | `locale-base` | folder of the locale files (default: the folder of this script) |
-| `build` | `fs2024` or `other`: **presets the target format and hides that question**. An embedding application that decides the format itself sets this; standalone, leave it out and the converter asks |
 | `hz`, `systems`, `typerole`, `elevation-scale`, `altitude-offset`, `smooth-pos`, `ground-clearance`, `controls`, `no-url-params`, `auto-convert` | forwarded to `<joinfs-gpx-to-jfs>` (see its README) |
 
 ### API and events
