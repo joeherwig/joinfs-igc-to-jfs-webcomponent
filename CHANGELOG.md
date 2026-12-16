@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Recordings are written as `.jfs2`, the format of JoinFS 26.8 and later (through the GPX converter).
+- The `build` attribute is gone: `.jfs2` has one layout for every simulator.
+
 ## 0.1.0
 
 First version.

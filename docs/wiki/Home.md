@@ -1,6 +1,6 @@
 # joinfs-igc-to-jfs
 
-Turn an **IGC glider flight log** into a **JoinFS recording** (`.jfs`), in your browser, so a real soaring flight can be
+Turn an **IGC glider flight log** into a **JoinFS recording** (`.jfs2`, JoinFS 26.8 and later), in your browser, so a real soaring flight can be
 replayed in JoinFS. Nothing is uploaded.
 
 ![The converter with a loaded IGC file](images/demo-loaded.png)

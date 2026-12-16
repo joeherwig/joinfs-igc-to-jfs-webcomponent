@@ -1,7 +1,7 @@
 {
   "name": "joinfs-igc-to-jfs-webcomponent",
   "version": "0.1.0",
-  "description": "Web component that converts IGC glider flight logs into JoinFS recordings (.jfs) in the browser, on top of joinfs-gpx-to-jfs.",
+  "description": "Web component that converts IGC glider flight logs into JoinFS recordings (.jfs2) in the browser, on top of joinfs-gpx-to-jfs.",
   "keywords": ["joinfs", "igc", "jfs", "glider", "soaring", "flight-simulator", "msfs", "web-component", "custom-element"],
   "license": "CC-BY-NC-SA-4.0",
   "private": true,

@@ -29,7 +29,6 @@ folder. See [Languages](Languages).
 | `lang` | force a language; observed, so changing it re-renders the component |
 | `converter-src` | URL of `joinfs-gpx-to-jfs.js` if it is not defined yet |
 | `locale-base` | folder of the locale files (default: the folder of the script) |
-| `build` | `fs2024` or `other`. **Presets the target format and hides that question.** An application that decides the format itself sets it; for a stand-alone page leave it out and the converter asks |
 | `hz`, `systems`, `typerole`, `elevation-scale`, `altitude-offset`, `smooth-pos`, `ground-clearance`, `controls`, `no-url-params`, `auto-convert` | passed on to the GPX converter, see its README. `typerole` defaults to `glider` |
 
 ## Methods and events
@@ -56,8 +55,8 @@ const form = JoinfsIgc.prefillFor(meta);             // { icaoType, callsign?, m
 
 The GPX converter takes its form defaults from the preferences stored under its `storage-key`. For every file the wrapper
 stores the values under a private key, starts the converter with that key, and removes it afterwards, so only the wanted
-fields are prefilled (a preset `build` stays hidden) and nothing lingers in the browser. Without usable storage the values are
-passed as attributes and the form then shows every field, including the build.
+fields are prefilled and nothing lingers in the browser. Without usable storage the values are passed as attributes plus
+`editable`, so the fields stay visible.
 
 ## Run the demo
 
